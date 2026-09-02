@@ -1,9 +1,12 @@
 [English](./README.md) / [Spanish](./README_es.md) / [Korean](./README_ko.md) / [Chinese](./README_zh.md) / [Bengali](./README_bn.md) / [Indonesian](./README_id.md) / [Italian](./README_it.md) / [Portuguese](./README_pt.md) / [Vietnamese](./README_vn.md) / [Japanese](./README_ja.md)
 
-# This is a fork
-I'm using this repository to work on the fast.ai Practical Deep Learning for Coders course. It contains all corresponding files, notebooks, and data, in addition to any independent projects I've created relating to the material.
+# Notice
+I'm using this repository to work on the fast.ai Practical Deep Learning for Coders course. However, it also contains various side-projects and undertakings I've adventured into, outside of the course. Since much of the information inside the fast.ai course is now deprecated and outdated, much of what you see here is quite diferent. It contains all corresponding files, notebooks, and data, in addition to any independent projects I've created relating to the material.
 
-# The fastai book
+# Quarto project
+I'm working on setting up a live, centralized Quarto website to host various classifier models across the course. The files and setup for Quarto will exist in this repository, not the broken erilea-models one. When that site is up, you will much more easily be able to access blogs, documentation, and experiment with model embeds I put up on there. I will also use that site to experiment with the V2 of the painting classifier.
+
+# The fastai book (copied from original repository)
 
 These notebooks cover an introduction to deep learning, [fastai](https://docs.fast.ai/), and [PyTorch](https://pytorch.org/). fastai is a layered API for deep learning; for more information, see [the fastai paper](https://www.mdpi.com/2078-2489/11/2/108). Everything in this repo is copyright Jeremy Howard and Sylvain Gugger, 2020 onwards. A selection of chapters is available to [read online here](https://fastai.github.io/fastbook2e/).
 
